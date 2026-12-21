@@ -1,0 +1,13 @@
+# MATLAB / Simulink - fichiers temporaires a ne PAS envoyer
+*.slxc
+*.asv
+*.autosave
+slprj/
+sccprj/
+*.slx.r*
+*.mex*
+codegen/
+*.p
+# systeme
+.DS_Store
+Thumbs.db
